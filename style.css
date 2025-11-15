@@ -1,0 +1,104 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: black;
+  position: static;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav li {
+  margin: 0 50px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 20px 120px;
+  display: block;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #333;
+}
+
+.introduction .img {
+  width: 100%;
+  height: 100%;
+}
+
+.introduction .img img {
+  width: 100%;
+  height: 100%;
+}
+
+.introduction .img .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.introduction .img .text h1 {
+  font-size: 60px;
+  margin: 0;
+  padding: 0;
+}
+
+.introduction .img .text h2 {
+  font-size: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.about {
+  width: 500px;
+  max-width: 900px;
+  margin: 60px auto;
+  font-family:sans-serif;
+  color: #333;
+}
+
+.about h3 {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+.about p {
+  margin: 20px 0;
+}
+
+.about .gray-p{
+  background: #f2f2f2;
+  padding: 15px;
+}
+
+.about-img {
+  margin-top: 40px;
+}
+.about-img img {
+    width: 100%;
+    max-width: 900px;
+}
